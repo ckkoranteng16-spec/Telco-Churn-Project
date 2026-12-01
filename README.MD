@@ -139,10 +139,10 @@ The highest accuracy did not correspond to the highest F1-score. This highlights
 ## Repository Structure
 
 ```text
-churn-project/
+Telco-Churn-Project/
 │
 ├── .gitignore
-├── README.md
+├── README.MD
 ├── requirements.txt
 └── telco_customer_churn_project.ipynb
 ```
@@ -152,13 +152,13 @@ churn-project/
 1. Clone the repository:
 
 ```bash
-git clone <your-repository-url>
+git clone https://github.com/ckkoranteng16-spec/Telco-Churn-Project.git
 ```
 
 2. Navigate into the project directory:
 
 ```bash
-cd churn-project
+cd Telco-Churn-Project
 ```
 
 3. Install the required libraries:
