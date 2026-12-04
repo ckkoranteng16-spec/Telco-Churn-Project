@@ -106,10 +106,10 @@ The following results were obtained from the completed experiments.
 | Drop Missing | Logistic Regression | 0.8056 | 0.6620 | 0.5508 | 0.6013 | 0.8467 |
 | Estimate Missing | Decision Tree | 0.7356 | 0.5031 | 0.5198 | 0.5113 | 0.6671 |
 | Estimate Missing | Logistic Regression | 0.8051 | 0.6607 | 0.5497 | 0.6001 | 0.8467 |
-| Scaling | Decision Tree | 0.7356 | 0.5031 | 0.5198 | 0.5113 | 0.6674 |
-| Scaling | Logistic Regression | 0.8048 | 0.6602 | 0.5487 | 0.5993 | 0.8465 |
 | Class Weighting | Decision Tree | 0.7288 | 0.4903 | 0.4845 | 0.4874 | 0.6510 |
 | Class Weighting | Logistic Regression | 0.7447 | 0.5128 | 0.8118 | **0.6286** | 0.8457 |
+
+> **Reproducibility note:** The scaling implementation has been corrected so that only original numerical features are standardized; one-hot encoded categorical columns remain unchanged. The earlier scaling metrics are intentionally omitted until the notebook is rerun with this corrected implementation. Run all notebook cells from top to bottom to regenerate the complete results table.
 
 ### Key Findings
 
